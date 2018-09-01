@@ -36,7 +36,7 @@ for (it = v.begin() ; it != v.end(); ++it)
         
 **Header file:** #include\<list>
 
-#  **4. Map **     
+#  4. Map              
 #include <map>        
      
 ## Insert:    
@@ -44,6 +44,6 @@ map<char,int> m;
 1. m.insert (pair<char,int>('a',100) );
 2. m.insert(make_pair('b',200));
 3. pair<char,int> p;
-   p=make_pair('c',300)
+   p=make_pair('c',300);
    m.insert(p);
 
