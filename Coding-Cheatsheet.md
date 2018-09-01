@@ -4,7 +4,7 @@
 #include\<vector>     
 
 **Declaration:**     
-_1-d vector:_   vector\<int> v;      
+_1-d vector:||_   vector\<int> v;      
 _1-d vector of n size:_    vector\<int> v(n);     
 _1-d vector of n size initialized with x:_     vector\<int> v(n,x);          
 _2-d vector:_       vector\<vector\<int> > v;      
