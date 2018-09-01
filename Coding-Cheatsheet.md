@@ -1,9 +1,8 @@
 # **Vector:**    
 
-### **Header file:**   
-#include\<vector>     
+**Header file:** #include\<vector>     
 
-**Declaration:**     
+## **Declaration:**     
 **_1-d vector:_** vector\<int> v;      
 **_1-d vector of n size:_** vector\<int> v(n);     
 **_1-d vector of n size initialized with x:_** vector\<int> v(n,x);          
@@ -11,13 +10,13 @@
 **_2-d vector of n size:_** vector\<vector\<int> > v(n,vector\<int>(n));    
 **_2-d vector of n size initialized with x:_** vector\<vector\<int> > v(n,vector\<int>(n,x));     
       
-**Insert:**      
+## **Insert:**      
 **_Inserting x in vector v:_** v.push_back(x)      
       
-**Get length:**      
+## **Get length:**      
 **_Length of vector v:_** v.size()      
         
-**Sort:**    
+## **Sort:**    
 **_header file:_** #include\<algorithm>    
 **_Sorting elements of vector v:_** sort(v.begin(),v.end());       
 
