@@ -9,7 +9,11 @@
 **_2-d vector:_** vector\<vector\<int> > v;      
 **_2-d vector of n size:_** vector\<vector\<int> > v(n,vector\<int>(n));    
 **_2-d vector of n size initialized with x:_** vector\<vector\<int> > v(n,vector\<int>(n,x));     
-      
+
+## **Declaring 2D vector globally:**     
+**_Global declaration:_** vector\<vector\<int> > v;      
+**_Declare within the function:_** v=vector\<vector\<int> >(n,(n,0));       
+         
 ## **Insert:**      
 **_Inserting x in vector v:_** v.push_back(x)      
       
