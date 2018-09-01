@@ -1,4 +1,4 @@
-# **Vector:**    
+# **1. Vector:**    
 
 **Header file:** #include\<vector>     
 
@@ -19,9 +19,17 @@
 ## **Sort:**    
 **_header file:_** #include\<algorithm>    
 **_Sorting elements of vector v:_** sort(v.begin(),v.end());       
-
     
+# **2. Set**      
 
+**Header file:** #include\<set>      
+         
+## Insert:      
+**_Inserting x in set s:_** s.insert(x)     
+              
+#  **3. List**       
+        
+**Header file:** #include\<list>
 
 
 
