@@ -18,7 +18,12 @@
         
 ## **Sort:**    
 **_header file:_** #include\<algorithm>    
-**_Sorting elements of vector v:_** sort(v.begin(),v.end());       
+**_Sorting elements of vector v:_** sort(v.begin(),v.end());  
+
+## **Iterator:**       
+vector<int>::iterator it;       
+for (it = v.begin() ; it != v.end(); ++it)      
+    cout << *it<<endl;         
     
 # **2. Set**      
 
@@ -31,6 +36,14 @@
         
 **Header file:** #include\<list>
 
-
-
+# **3. Map **     
+#include <map>        
+     
+## Insert:    
+map<char,int> m;      
+1. m.insert (pair<char,int>('a',100) );
+2. m.insert(make_pair('b',200));
+3. pair<char,int> p;
+   p=make_pair('c',300)
+   m.insert(p);
 
