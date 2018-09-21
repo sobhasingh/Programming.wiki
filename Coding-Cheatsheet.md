@@ -78,7 +78,8 @@ if(q.empty())
  cout<<"empty";     
 
 **String Operations:**     
-* int main () {              
+* **istringstream Class**       
+int main () {              
   istringstream iss;                
   string strvalues = "32 240 2 1450";               
   iss.str (strvalues);           
