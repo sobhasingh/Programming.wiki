@@ -76,5 +76,29 @@ q.pop();
          
 if(q.empty())      
  cout<<"empty";     
+
+*String Operations:*     
+int main () {              
+  istringstream iss;                
+  string strvalues = "32 240 2 1450";               
+  iss.str (strvalues);           
+  for (int n=0; n<4; n++)             
+  {            
+    int val;              
+    iss >> val;            
+    cout << val << '\n';             
+  }           
+  cout << "Finished writing the numbers in: ";              
+  cout << iss.str() << '\n';            
+  return 0;           
+}                 
+Edit & Run                
+32             
+240               
+2              
+1450          
+Finished writing the numbers in: 32 240 2 1450             
+ 
+
  
 
