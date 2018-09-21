@@ -78,7 +78,7 @@ if(q.empty())
  cout<<"empty";     
 
 **String Operations:**     
-int main () {              
+* int main () {              
   istringstream iss;                
   string strvalues = "32 240 2 1450";               
   iss.str (strvalues);           
@@ -97,7 +97,10 @@ int main () {
 240               
 2              
 1450          
-Finished writing the numbers in: 32 240 2 1450             
+Finished writing the numbers in: 32 240 2 1450      
+* **String to integer**      
+string str="12";
+int x=stoi(str);              
  
 
  
