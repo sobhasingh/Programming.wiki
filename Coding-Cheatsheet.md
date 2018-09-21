@@ -77,7 +77,7 @@ q.pop();
 if(q.empty())      
  cout<<"empty";     
 
-*String Operations:*     
+**String Operations:**     
 int main () {              
   istringstream iss;                
   string strvalues = "32 240 2 1450";               
@@ -92,7 +92,7 @@ int main () {
   cout << iss.str() << '\n';            
   return 0;           
 }                 
-Edit & Run                
+**Edit & Run**                
 32             
 240               
 2              
